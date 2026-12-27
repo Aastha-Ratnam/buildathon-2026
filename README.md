@@ -1,7 +1,7 @@
 # buildathon-2026
 
 
-CampusConnect
+Campus Hive
 
 Our Campus, Connected.
 
